@@ -1657,19 +1657,7 @@ body.edit-mode .emp-sel{display:block}
     applyRolePermissions();
     rebuildNavigation();
   </script>
-<!-- SCM Music Player https://scmplayer.net -->
-  <script>
-    // Só carrega quando a revista é aberta por link (http/https); aberta como arquivo, o player deixaria a tela em branco
-    if (/^https?:$/.test(location.protocol)) {
-      const scm = document.createElement('script');
-      scm.id = 'scmScript';
-      scm.async = false;
-      scm.src = 'https://scmplayer.net/script.scm.js';
-      scm.setAttribute('data-config', "{'skin':'skins/cyber/skin.css','volume':50,'shuffle':false,'repeat':1,'placement':'top','showplaylist':false,'playlist':[{'title':'1','url':'https://www.youtube.com/watch?v=FLTPE5R18ao&list=RDFLTPE5R18ao&start_radio=1'},{'title':'2','url':'https://www.youtube.com/watch?v=6tz1_znrbmc&list=RD6tz1_znrbmc&start_radio=1'},{'title':'3','url':'https://www.youtube.com/watch?v=u2ah9tWTkmk&list=RDu2ah9tWTkmk&start_radio=1'}]}");
-      document.body.appendChild(scm);
-    }
-  </script>
-  <!-- SCM Music Player script end -->
+
 <script>document.addEventListener('click',e=>{const d=e.target.closest('.color-dot');if(!d||!currentRole)return;const c=d.closest('.person-card');c.style.borderTop='10px solid '+d.dataset.cor;saveGridState(c.parentElement.id);});</script><script>
 (()=>{
 const EMP={grupo:'Grupo LASS',lass:'LASS Máquinas',lagross:'Lagross',terrazul:'Terrazul',ssparts:'SS Parts',movilass:'Movilass'};
